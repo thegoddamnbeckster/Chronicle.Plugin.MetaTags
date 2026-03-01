@@ -1,0 +1,10 @@
+﻿{
+  "plugin_id": "chronicle.plugin.metatags",
+  "name": "Meta Tags",
+  "version": "1.0.0",
+  "author": "thegoddamnbeckster",
+  "description": "Chronicle metadata plugin for Meta Tags.",
+  "entry_type": "Chronicle.Plugin.MetaTags.MetaTagsPlugin",
+  "min_chronicle_version": "0.6.0",
+  "supported_media_types": ["weblink"]
+}
